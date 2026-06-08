@@ -1,0 +1,39 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none" />
+    <bitmap id="alba" filename="wi-sunrise.png" />
+    <bitmap id="tramonto" filename="wi-sunset.png" />
+    <bitmap id="btOn" filename="blueOn16.png" />
+    <bitmap id="btOff" filename="blueOff16.png" />
+
+    <bitmap id="wi_day_sunny" filename="wi-day-sunny.png" />
+    <bitmap id="wi_day_sunny_overcast" filename="wi-day-sunny-overcast.png" />
+    <bitmap id="wi_day_cloudy" filename="wi-day-cloudy.png" />
+    <bitmap id="wi_cloudy" filename="wi-cloudy.png" />
+    <bitmap id="wi_day_fog" filename="wi-day-fog.png" />
+    <bitmap id="wi_day_haze" filename="wi-day-haze.png" />
+    <bitmap id="wi_day_sprinkle" filename="wi-day-sprinkle.png" />
+    <bitmap id="wi_sprinkle" filename="wi-sprinkle.png" />
+    <bitmap id="wi_rain_mix" filename="wi-rain-mix.png" />
+    <bitmap id="wi_day_rain" filename="wi-day-rain.png" />
+    <bitmap id="wi_rain" filename="wi-rain.png" />
+    <bitmap id="wi_rain_wind" filename="wi-rain-wind.png" />
+    <bitmap id="wi_day_snow" filename="wi-day-snow.png" />
+    <bitmap id="wi_snow" filename="wi-snow.png" />
+    <bitmap id="wi_snow_wind" filename="wi-snow-wind.png" />
+    <bitmap id="wi_day_showers" filename="wi-day-showers.png" />
+    <bitmap id="wi_showers" filename="wi-showers.png" />
+    <bitmap id="wi_storm_showers" filename="wi-storm-showers.png" />
+    <bitmap id="wi_thunderstorm" filename="wi-thunderstorm.png" />
+    <bitmap id="wi_na" filename="wi-na.png" />
+
+    <bitmap id="windIcon" filename="wi-strong-wind.png" />
+    <bitmap id="term" filename="wi-thermometer.png" />
+    <bitmap id="copertura" filename="wi-cloudy-new.png" />
+    <bitmap id="step" filename="step.png" />
+    <bitmap id="medaglia" filename="medaglia.png" />
+    <bitmap id="fire" filename="fire.png" />
+    <bitmap id="scale" filename="scale.png" />
+    
+
+
+</drawables>

@@ -1,0 +1,5 @@
+<layout id="WatchFace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+  
+   
+    <bitmap  id="Backgroound" x="0" y="0" filename="QuadranteLay260x260meteo.png"  />
+</layout>
